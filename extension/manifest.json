@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "Loom",
+  "version": "1.0",
+  "description": "Tells if your comment is redundant before you comment",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.youtube.com/*",
+    "*://*.reddit.com/*",
+    "https://*.ngrok-free.app/*",
+    "https://*.ngrok-free.dev/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16":  "icons/loom-16.png",
+      "32":  "icons/loom-32.png",
+      "48":  "icons/loom-48.png",
+      "128": "icons/loom-128.png"
+    },
+    "default_title": "Loom — smarter comments"
+  },
+  "icons": {
+    "16":  "icons/loom-16.png",
+    "48":  "icons/loom-48.png",
+    "128": "icons/loom-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://*.reddit.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

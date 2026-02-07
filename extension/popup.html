@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Loom</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 360px;
+      min-height: 420px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;
+      background: #0a0a1f;
+      color: #f0f0ff;
+      overflow: hidden;
+    }
+
+    .container {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 40px 28px 36px;
+      background:
+        linear-gradient(135deg,
+          rgba(10, 20, 60, 0.88),
+          rgba(30, 10, 60, 0.86)
+        ),
+        radial-gradient(circle at 30% 20%, rgba(0, 255, 255, 0.07) 0%, transparent 40%),
+        radial-gradient(circle at 70% 80%, rgba(180, 80, 255, 0.09) 0%, transparent 50%);
+      backdrop-filter: blur(20px) saturate(1.4);
+      -webkit-backdrop-filter: blur(20px) saturate(1.4);
+      border: 1px solid rgba(100, 160, 255, 0.18);
+      box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.04),
+        inset 0 -1px 0 rgba(0,0,0,0.4);
+    }
+
+    .logo-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .logo-title h1 {
+      font-size: 3.4rem;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      line-height: 0.92;
+      background: linear-gradient(90deg,
+        #00f0ff 0%,
+        #a06bff 35%,
+        #c04aff 65%,
+        #00e0ff 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 8px rgba(0, 220, 255, 0.35));
+    }
+
+    .tagline {
+      margin-top: 8px;
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: #b0c0ff;
+      letter-spacing: 0.4px;
+      opacity: 0.92;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 36px;
+      text-align: center;
+    }
+
+    .description {
+      font-size: 1.03rem;
+      line-height: 1.58;
+      color: #e0e0ff;
+      font-weight: 430;
+      opacity: 0.94;
+    }
+
+    .steps {
+      font-size: 1.04rem;
+      line-height: 1.65;
+      color: #d0d0ff;
+      font-weight: 450;
+    }
+
+    .highlight {
+      color: #40f0ff;
+      font-weight: 600;
+    }
+
+    strong {
+      color: #a8d4ff;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="logo-title">
+      <h1>Loom</h1>
+      <div class="tagline">Powered by Gemini 3</div>
+    </div>
+
+    <div class="content">
+
+      <div class="description">
+        <b>End the cycle of repetitive comments. Go to YouTube or Reddit and type a comment to get started!</b>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
